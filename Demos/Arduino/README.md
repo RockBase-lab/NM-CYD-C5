@@ -1,5 +1,7 @@
 # How use NM-CYD-C5 with Arduino
 
+For the ready-to-open sketches, see the [Arduino examples](../../examples/arduino/README.md).
+
 ## 1. Add ESP32 Board Support
 1. Go to `File`->`Preferences`
 

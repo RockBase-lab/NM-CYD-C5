@@ -57,6 +57,8 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 When you use TFT_eSPI to work with the LCD, you should add `TFT_eSPI_ESP32_C5.c/h` to the Processors directory, and update `TFT_eSPI.c/h` with `CONFIG_IDF_TARGET_ESP32C5`.
 These files can be found in `Demos\Arduino\libraries\TFT_eSPI`.
 
+The [Arduino examples](examples/arduino/README.md) cover LVGL touch, MLX90640 thermal imaging, AHT20 and the onboard WS2812.
+
 ## Pinout of NM-CYD-C5
 
 ### Using ST7789 with XPT2046 for Touchscreen, Shared SPI
@@ -77,7 +79,7 @@ These files can be found in `Demos\Arduino\libraries\TFT_eSPI`.
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| 3.3V | IO9 | IO8 | GND |
+| 3.3V | IO9 (SDA) | IO8 (SCL) | GND |
 
 *Note: IO8 and IO9 are used for the I2C bus and are pulled up on the board via R32 and R33 — please keep this in mind when using them.*
 

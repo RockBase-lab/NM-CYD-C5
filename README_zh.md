@@ -57,6 +57,8 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 使用 TFT_eSPI 驱动 LCD 时，您需要将 `TFT_eSPI_ESP32_C5.c/h` 添加到 Processors 目录，并在 `TFT_eSPI.c/h` 中更新 `CONFIG_IDF_TARGET_ESP32C5`。
 相关文件可在 `Demos\Arduino\libraries\TFT_eSPI` 中找到。
 
+[Arduino 示例](examples/arduino/README_zh.md)包含 LVGL 触摸、MLX90640 热成像、AHT20 温湿度和板载 WS2812。
+
 ## NM-CYD-C5 引脚定义
 
 ### 使用 ST7789 驱动显示屏，XPT2046 驱动触摸屏，共享 SPI 总线
@@ -77,7 +79,7 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| 3.3V | IO9 | IO8 | GND |
+| 3.3V | IO9 (SDA) | IO8 (SCL) | GND |
 
 *注意：IO8和IO9用于I2C总线应用，在电路板上通过R32与R33上拉，使用中需要注意。*
 
