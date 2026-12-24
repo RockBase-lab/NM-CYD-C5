@@ -57,7 +57,18 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 使用 TFT_eSPI 驱动 LCD 时，您需要将 `TFT_eSPI_ESP32_C5.c/h` 添加到 Processors 目录，并在 `TFT_eSPI.c/h` 中更新 `CONFIG_IDF_TARGET_ESP32C5`。
 相关文件可在 `Demos\Arduino\libraries\TFT_eSPI` 中找到。
 
+## Arduino 示例
 [Arduino 示例](examples/arduino/README_zh.md)包含 LVGL 触摸、MLX90640 热成像、AHT20 温湿度和板载 WS2812。
+
+![MLX90640](Documention/pics/thermal.gif)
+
+- MLX90640BAA: 视场角为 110°*75°, 属于大视角，适合近距离测量。
+- MLX90640BAB: 视场角为 55°*35°, 视场角较小，适合远距离测量。
+
+![RockBase MLX90640 Module](Documention/pics/MLX90640.png)
+
+
+*RockBase MLX90640模块可以在[RockBase官方链接](https://rockbase.shop/products/nm-cyd-c5-colorful)中找到。*
 
 ## NM-CYD-C5 引脚定义
 
@@ -158,16 +169,12 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 
 - [NMMiner](https://github.com/NMminer1024/NMMiner)
 - [Brucefw](https://github.com/BruceDevices/firmware)
-- [ESP32Marauder](https://github.com/RockBase-iot/ESP32Marauder)
-- [Rogue-Radar](https://github.com/RockBase-iot/Rogue-Radar-CYD)
-
-    Rogue Radar 是一款手持 ESP32 固件，将多种无线和实用工具集成到一个旋钮驱动的界面中。
-
+- [ESP32Marauder](https://github.com/RockBase-lab/ESP32Marauder)
 - [CYM (Cheap Yellow Monster)](https://github.com/JimGat/CYM-NM28C5)
 
     Cheap Yellow Monster 是一款基于 NM-CYD-C5 运行的便携式触摸屏 WiFi 安全工具包。
 
-- [Launcher](https://github.com/RockBase-iot/Launcher)
+- [Launcher](https://github.com/RockBase-lab/Launcher)
 
     适用于 M5Stack、Lilygo、CYD、Marauder 和 ESP32 设备的应用程序启动器。
 
@@ -187,6 +194,14 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 
     *新版本发布*：ESP-Claw 0.3.0 已更新支持 NM-CYD-C5，合并了 `espressif/master` 的新功能。
 
+- [MeshDeck](https://github.com/fejkone/MeshDeck)
+
+    MeshDeck 是一个开源项目，可通过 BLE 或 Wi-Fi TCP（端口 5000）无线连接任意 MeshCore Companion Radio，将一块便宜的 ESP32 显示屏变成常开的桌面或便携聊天站，无需占用手机。
+
+- [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD)
+
+    SquachWatch-CYD通过Sniff WiFi/BLE，检测Flock Safety摄像头、Axon执法记录仪、录音眼睛、AirTags/无人机等硬件的无线信号，ESP32-C5上还支持5GHz频段扫描。
+    
 如果您只想刷入固件，可以尝试 [RockBase IoT Web Flasher](https://flash.rockbaseiot.com)，选择设备类型 nm-cyd-c5。
 
 如果您期望将您开发的固件或项目在 NM-CYD-C5 上运行，请联系 RockBase IoT 团队，我们将协助您进行适配和测试。
@@ -195,18 +210,17 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 
 ## 进行中的项目
 
-- [HaleHound-CYD](https://github.com/RockBase-iot/HaleHound-CYD)
-
-    原始的 [HaleHound-CYD 项目](https://github.com/JesseCHale/HaleHound-CYD)已闭源，因此本仓库尝试继续为 NM-CYD-C5 进行开发和适配。
-
-- [ESP32-KillerBee](https://github.com/RockBase-iot/ESP32-KillerBee)
 - [ESP32DualBandWardriver](https://github.com/justcallmekoko/ESP32DualBandWardriver)
 - [PorkchopS3-C5](https://github.com/Xombi3/PorkchopS3-C5)
-- [The Poom](https://github.com/RockBase-iot/the_poom)
-
-    The Poom 改编自 the_pom 多功能工具固件，适配于 NM-CYD-C5。
 
 # 更新日志
+
+## 2026-12-18
+
+- 切换官方github账号：RockBase-lab;
+- 新增Arduino示例代码，支持热成像MLX90640示例代码；
+- 新增项目[MeshDeck](https://github.com/fejkone/MeshDeck);
+- 新增项目[SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD);
 
 ## 2026-9-14
 

@@ -57,7 +57,18 @@ platform = https://github.com/pioarduino/platform-espressif32/releases/download/
 When you use TFT_eSPI to work with the LCD, you should add `TFT_eSPI_ESP32_C5.c/h` to the Processors directory, and update `TFT_eSPI.c/h` with `CONFIG_IDF_TARGET_ESP32C5`.
 These files can be found in `Demos\Arduino\libraries\TFT_eSPI`.
 
+## Arduino Examples
+
 The [Arduino examples](examples/arduino/README.md) cover LVGL touch, MLX90640 thermal imaging, AHT20 and the onboard WS2812.
+
+![MLX90640](Documention/pics/thermal.gif)
+
+- MLX90640BAA: Field of view angle 110*75 degrees, large angle, suitable for close range measurement.
+- MLX90640BAB: Field of view angle 55*35 degrees, small range, suitable for long distance measurement.
+
+![RockBase MLX90640 Module](Documention/pics/MLX90640.png)
+
+The RockBase MLX90640 Module can get from [RockBase IoT Official Store](https://rockbase.shop/products/nm-cyd-c5-colorful).
 
 ## Pinout of NM-CYD-C5
 
@@ -158,16 +169,12 @@ In response to widespread user demand, the latest batch of NM-CYD-C5-Colorful in
 
 - [NMMiner](https://github.com/NMminer1024/NMMiner)
 - [Brucefw](https://github.com/BruceDevices/firmware)
-- [ESP32Marauder](https://github.com/RockBase-iot/ESP32Marauder)
-- [Rogue-Radar](https://github.com/RockBase-iot/Rogue-Radar-CYD)
-
-    Rogue Radar is a handheld ESP32 firmware that combines multiple wireless and utility tools into one rotary-driven interface.
-
+- [ESP32Marauder](https://github.com/RockBase-lab/ESP32Marauder)
 - [CYM (Cheap Yellow Monster)](https://github.com/JimGat/CYM-NM28C5)
 
     Cheap Yellow Monster is a portable, touchscreen-driven WiFi security toolkit running on the NM-CYD-C5.
 
-- [Launcher](https://github.com/RockBase-iot/Launcher)
+- [Launcher](https://github.com/RockBase-lab/Launcher)
 
     Application launcher for M5Stack, Lilygo, CYDs, Marauder and ESP32 devices.
 
@@ -187,6 +194,14 @@ In response to widespread user demand, the latest batch of NM-CYD-C5-Colorful in
 
     *New Version Released*: ESP-Claw 0.3.0 has been updated to support NM-CYD-C5, merging new features from `espressif/master`.
 
+- [MeshDeck](https://github.com/fejkone/MeshDeck)
+
+    MeshDeck is an open-source project, which connect wirelessly to any MeshCore Companion Radio over BLE or Wi-Fi TCP (port 5000) -- turning an inexpensive ESP32 display into an always-on desk or portable chat station without typing up your smartphone.
+
+- [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD)
+
+    SquachWatch-CYD sniffs WiFi and Bluetooth for known wireless signatures of Flock Safety cameras, Axon body cameras, recording glasses, card skimmers, AirTags, drones, proximity beacons and pentest hardware. The ESP32-C5 boards scan 5 GHz as well.
+
 If you just want to flash the firmware, you can try the [RockBase IoT Web Flasher](https://flash.rockbaseiot.com) and choose device type `nm-cyd-c5`.
 
 If you would like your firmware or project to run on the NM-CYD-C5, please contact the RockBase IoT team and we will assist you with adaptation and testing.
@@ -195,18 +210,17 @@ For firmware you would like to offer as a download on our Web Flasher, please ch
 
 ## Ongoing Projects
 
-- [HaleHound-CYD](https://github.com/RockBase-iot/HaleHound-CYD)
-
-    The [Original HaleHound-CYD Project](https://github.com/JesseCHale/HaleHound-CYD) closed the source codes, so this repository trying to continue the development and adaptation for the NM-CYD-C5.
-
-- [ESP32-KillerBee](https://github.com/RockBase-iot/ESP32-KillerBee)
 - [ESP32DualBandWardriver](https://github.com/justcallmekoko/ESP32DualBandWardriver)
 - [PorkchopS3-C5](https://github.com/Xombi3/PorkchopS3-C5)
-- [The Poom](https://github.com/RockBase-iot/the_poom)
-
-    The Poom is adapted from the the_pom multitool firmware for the NM-CYD-C5.
 
 # Release Log
+
+## 2026-12-18
+
+- Switched the official GitHub account to RockBase-lab.
+- Added new Arduino examples, including the MLX90640 thermal imaging example.
+- Added a new supported project: [MeshDeck](https://github.com/fejkone/MeshDeck).
+- Added a new supported project: [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD).
 
 ## 2026-9-14
 
